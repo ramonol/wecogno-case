@@ -1,0 +1,13 @@
+# Dados e arquivos gerados
+/data/
+submissao_case.csv
+*.zip
+
+# Ambiente local
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
