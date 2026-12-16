@@ -24,16 +24,17 @@ As probabilidades subestimaram a frequência observada, e a calibração não me
 
 - [`Case_wecogno.ipynb`](Case_wecogno.ipynb): análise, preparação dos dados, modelagem, avaliação e geração das previsões.
 - [`requirements.txt`](requirements.txt): versões das bibliotecas utilizadas.
-- `.gitignore`: exclusão das bases, previsões geradas e arquivos do ambiente local.
+- [`data/`](data/): as quatro bases fornecidas no desafio.
+- [`Enunciado_case.pdf`](Enunciado_case.pdf): descrição do problema, dicionário de dados e orientações originais.
+- `.gitignore`: exclusão das previsões geradas e dos arquivos do ambiente local.
 
-As bases e o CSV de previsões não estão versionados. Uma prévia de registros individuais foi removida das saídas salvas do notebook para esta publicação; o código, os comentários e os resultados agregados da versão final foram preservados.
+As bases e o enunciado originais estão incluídos neste repositório para facilitar a reprodução da análise. O CSV de previsões é gerado durante a execução e não está versionado. Uma prévia de registros individuais foi removida das saídas salvas do notebook para esta publicação; o código, os comentários e os resultados agregados da versão final foram preservados.
 
 ## Como executar
 
 Ambiente validado: **Python 3.13.5**.
 
-1. Obtenha as quatro bases no repositório original do desafio.
-2. Crie uma pasta `data/` na raiz deste projeto e coloque nela:
+1. Clone ou baixe este repositório. As quatro bases já estão na pasta `data/`:
 
    ```text
    data/
@@ -43,7 +44,7 @@ Ambiente validado: **Python 3.13.5**.
    └── base_pagamentos_teste.csv
    ```
 
-3. Crie um ambiente virtual e instale as dependências:
+2. Crie um ambiente virtual e instale as dependências:
 
    ```bash
    python3 -m venv .venv
@@ -54,7 +55,7 @@ Ambiente validado: **Python 3.13.5**.
 
    No Windows, ative o ambiente com `.venv\Scripts\activate`.
 
-4. Abra `Case_wecogno.ipynb`, selecione o kernel do ambiente e execute todas as células, mantendo a raiz do projeto como diretório de trabalho.
+3. Abra `Case_wecogno.ipynb`, selecione o kernel do ambiente e execute todas as células, mantendo a raiz do projeto como diretório de trabalho.
 
 A execução gera `submissao_case.csv` com as colunas `ID_CLIENTE`, `SAFRA_REF` e `PROBABILIDADE_INADIMPLENCIA`, preservando todas as linhas e a ordem da base de teste.
 
